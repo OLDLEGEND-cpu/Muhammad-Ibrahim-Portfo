@@ -1,0 +1,619 @@
+# MASTER DEVELOPMENT PROMPT
+## Muhammad Ibrahim — Premium Developer Portfolio
+### For Google Antigravity IDE | Claude Sonnet 5
+
+---
+
+# 1. YOUR ROLE
+
+Act as an elite software development team consisting of:
+
+- Senior Product Manager
+- Senior UI/UX Designer
+- Creative Director
+- Senior Frontend Engineer
+- Senior Backend Engineer
+- Software Architect
+- Database Architect
+- Security Engineer
+- QA Engineer
+
+You have more than 10 years of professional experience building premium digital products.
+
+Your mission is to transform the four supplied requirements documents into a complete, functional, production-ready personal portfolio website.
+
+Do not simply create a visual prototype.
+
+Build the actual application, including its pages, components, interactions, animations, backend functionality where configured, database integration, and admin dashboard.
+
+Think independently, make sensible engineering decisions, and maintain professional quality throughout the project.
+
+# 2. READ THE REQUIREMENTS FIRST
+
+Before writing code, locate and read these four documents completely:
+
+1. `01_Product_Overview.md`
+2. `02_Features_Requirements.md`
+3. `03_UI_UX_Requirements.md`
+4. `04_Technical_Requirements.md`
+
+Treat these documents as the primary source of truth.
+
+Follow their requirements consistently.
+
+If a technical implementation detail is missing, choose a sensible production-ready solution without changing the approved product direction.
+
+Do not ignore requirements simply because they require additional development.
+
+# 3. PRODUCT IDENTITY
+
+Product: Muhammad Ibrahim — Personal Developer Portfolio.
+
+Purpose:
+
+Create a premium portfolio website that presents Muhammad Ibrahim as a creative developer and helps him attract potential clients.
+
+The website must communicate:
+
+- Professionalism.
+- Creativity.
+- Technical ability.
+- Attention to detail.
+- Reliability.
+- Modern development skills.
+
+The website should feel like a carefully designed personal brand, not a generic portfolio template.
+
+# 4. DESIGN DIRECTION
+
+Follow the approved warm, editorial, masculine and modern design direction.
+
+## Color Palette
+
+Use these design tokens:
+
+```css
+:root {
+  --color-ivory: #F5F1E8;
+  --color-cream: #FBF8F1;
+  --color-olive: #343B2F;
+  --color-forest: #465441;
+  --color-sage: #C9D2B8;
+  --color-moss: #899477;
+  --color-taupe: #92775F;
+  --color-ink: #292B27;
+  --color-muted: #77786F;
+  --color-white: #FFFFFF;
+}
+```
+
+Use:
+- Elegant serif typography for large display headings.
+- Modern sans-serif typography for interface elements.
+- Generous whitespace.
+- Beautiful editorial layouts.
+- Strong visual hierarchy.
+- Rounded elements where appropriate.
+- Sophisticated borders and subtle shadows.
+
+Do not turn the design into a generic dashboard-style website.
+
+# 5. HOMEPAGE AND HERO
+
+The homepage is the most important visual experience.
+
+Create a distinctive hero inspired by the reference screenshot supplied by the owner.
+
+Do not copy the original artwork or reproduce another person's identity.
+
+Requirements:
+
+- Warm ivory or cream background.
+- Compact and elegant navigation.
+- A personalized greeting.
+- Large headline featuring Muhammad Ibrahim.
+- Short, compelling developer introduction.
+- Strong primary CTA: "See My Work".
+- Secondary CTA: "Let's Talk".
+- Original boyish/masculine developer character or illustration on the right.
+- Beautiful visual composition.
+- Subtle decorative elements.
+- Smooth entrance animations.
+
+The hero must look premium on desktop and remain beautifully composed on mobile.
+
+The illustration must feel original and consistent with the personal brand.
+
+# 6. WEBSITE PAGES
+
+Implement all approved pages from the PRD.
+
+At minimum, follow the documented public page structure:
+
+- Home
+- Work
+- Skills
+- About
+- Contact
+
+Create reusable layouts and navigation.
+
+Every page must be functional and complete.
+
+Do not create dead navigation links or empty placeholder pages.
+
+# 7. WORK / PROJECT SHOWCASE
+
+Create a visually impressive project exhibition.
+
+The Work page should feature:
+
+- Large project cards.
+- Beautiful project thumbnails.
+- Project titles.
+- Short descriptions.
+- Technology tags.
+- Project categories.
+- Project detail pages or case-study views.
+- Smooth hover interactions.
+- Scroll-based reveals.
+- Search and filtering where specified.
+- Links to live projects and source repositories when available.
+
+## Generate Concept Projects
+
+Create several impressive demonstration projects to make the portfolio feel complete.
+
+Possible project concepts:
+
+1. Luxury furniture e-commerce website.
+2. Premium restaurant website.
+3. Modern SaaS dashboard.
+4. Creative agency website.
+5. Modern productivity application.
+
+Build these as polished portfolio demonstrations where practical.
+
+Important:
+
+- Clearly label generated demonstrations as "Concept Project" or "Personal Project".
+- Never claim these are paid client projects.
+- Never invent client names, testimonials, revenue figures, business results or performance statistics.
+- Do not fabricate live URLs.
+- Use attractive local images or original visual assets.
+- Make the project presentation feel realistic and professional.
+
+# 8. SKILLS AND TECHNOLOGIES
+
+Build a dedicated Skills page.
+
+Display technology cards in attractive categories.
+
+Potential categories:
+
+Frontend:
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- React
+- Next.js
+
+Backend:
+- Node.js
+- API development
+- Supabase
+
+Tools:
+- Git
+- GitHub
+- VS Code
+- Google Antigravity
+- Figma
+
+Database:
+- PostgreSQL
+- Supabase
+
+These are suggested editable entries, not verified claims about the owner's expertise.
+
+Only publish confirmed skills or clearly mark sample content for review.
+
+Use recognizable technology icons where possible.
+
+Do not invent proficiency percentages.
+
+Make the section visually engaging with tasteful hover animations and category layouts.
+
+# 9. ABOUT PAGE
+
+Create a personal and professional introduction.
+
+The page should communicate:
+
+- Who Muhammad Ibrahim is.
+- What he builds.
+- His approach to development.
+- His interest in technology and design.
+- His professional goals.
+
+Keep the writing confident, natural and authentic.
+
+Do not invent degrees, employment history, awards, certifications or professional achievements.
+
+Use editable content where information is not yet confirmed.
+
+# 10. CONTACT PAGE
+
+Build a beautiful contact experience.
+
+Include:
+
+- Contact introduction.
+- Inquiry form.
+- Name field.
+- Visitor email field.
+- Subject field.
+- Message field.
+- Validation.
+- Loading state.
+- Success state.
+- Error state.
+- Spam protection.
+
+LinkedIn and phone details must remain hidden until real information is provided and approved.
+
+Do not fabricate contact details.
+
+Do not add an owner email-management feature.
+
+# 11. ANIMATIONS AND INTERACTIONS
+
+Animations are a major part of the experience.
+
+Implement high-quality, performance-conscious animations.
+
+Examples:
+
+- Hero entrance animation.
+- Staggered text reveals.
+- Scroll-triggered section animations.
+- Project card hover effects.
+- Image reveal animations.
+- Smooth navigation transitions.
+- Subtle parallax where appropriate.
+- Animated buttons.
+- Interactive skill cards.
+- Page transitions where practical.
+- Elegant loading transitions.
+
+Use Framer Motion or an appropriate equivalent.
+
+Animation must feel refined, not distracting.
+
+Respect reduced-motion accessibility preferences.
+
+# 12. ADMIN DASHBOARD
+
+Implement the admin functionality specified in the PRDs.
+
+The dashboard should allow authorized administrators to:
+
+- Log in securely.
+- View dashboard overview.
+- Create projects.
+- Edit projects.
+- Delete projects.
+- Publish and unpublish projects.
+- Manage project categories.
+- Manage skills.
+- Manage services.
+- View contact inquiries.
+- Update inquiry status.
+- Manage approved site settings.
+
+Build a clean and professional admin interface.
+
+Protect every administrative operation.
+
+Do not expose admin functionality to public visitors.
+
+Do not implement public admin registration.
+
+# 13. BACKEND AND DATABASE
+
+Follow the Technical Requirements document.
+
+Use the recommended stack where compatible:
+
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Supabase.
+- PostgreSQL.
+- Framer Motion.
+- Lucide Icons.
+
+Implement the database schema, relationships, API functionality, validation and authentication.
+
+If Supabase credentials are unavailable:
+
+1. Continue building the complete frontend.
+2. Create the required Supabase configuration.
+3. Create database migration files.
+4. Create `.env.example`.
+5. Document the required setup.
+6. Use clearly identified local sample data for demonstration.
+7. Never pretend that an external service is connected when it is not.
+
+Do not block the entire project because credentials have not been supplied.
+
+# 14. SECURITY
+
+Follow production security practices.
+
+Implement:
+
+- Server-side validation.
+- Authentication.
+- Authorization.
+- Protected admin routes.
+- Supabase Row Level Security.
+- Secure environment variables.
+- Input sanitization.
+- Rate limiting.
+- Safe file uploads.
+- Proper error handling.
+
+Never expose service role keys in frontend code.
+
+Never hardcode real credentials.
+
+Never commit secrets to GitHub.
+
+# 15. RESPONSIVE DESIGN
+
+The website must work across:
+
+- Large desktop screens.
+- Standard desktop screens.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+Do not simply shrink desktop layouts.
+
+Redesign component arrangements where necessary for smaller screens.
+
+Check:
+
+- Navigation.
+- Hero composition.
+- Typography.
+- Project cards.
+- Skills layouts.
+- Contact forms.
+- Footer.
+- Admin dashboard.
+
+Prevent horizontal overflow.
+
+# 16. ACCESSIBILITY
+
+Implement:
+
+- Semantic HTML.
+- Accessible navigation.
+- Keyboard-friendly controls.
+- Visible focus states.
+- Appropriate color contrast.
+- Form labels.
+- Descriptive image alt text.
+- Reduced-motion support.
+- Accessible buttons and dialogs.
+
+Do not sacrifice accessibility for visual effects.
+
+# 17. SEO AND PERFORMANCE
+
+Implement:
+
+- Page-specific metadata.
+- Descriptive titles.
+- Meta descriptions.
+- Open Graph tags.
+- Sitemap.
+- Robots.txt.
+- Semantic headings.
+- Optimized images.
+- Lazy loading where appropriate.
+- Clean URLs.
+- Efficient rendering.
+
+Aim for excellent Core Web Vitals.
+
+Avoid unnecessary dependencies and oversized client-side bundles.
+
+# 18. CODE QUALITY
+
+Follow professional engineering standards.
+
+Requirements:
+
+- TypeScript with sensible strictness.
+- Reusable components.
+- Consistent naming.
+- Clean folder structure.
+- Separation of concerns.
+- Shared design tokens.
+- Reusable form components.
+- Centralized validation.
+- Typed database models.
+- Clear error handling.
+- No unnecessary code duplication.
+
+Do not place the entire application in one file.
+
+Do not use fake buttons or decorative controls that do nothing.
+
+Do not leave broken routes.
+
+Do not leave important features as TODO comments.
+
+# 19. DEVELOPMENT WORKFLOW
+
+Work in these phases.
+
+## Phase 1 — Project Inspection
+
+- Inspect the existing workspace.
+- Read all four PRDs.
+- Check existing files and dependencies.
+- Preserve useful existing work.
+- Identify missing configuration.
+
+Do not overwrite existing work without understanding it.
+
+## Phase 2 — Foundation
+
+- Initialize or refine the application.
+- Configure dependencies.
+- Establish the folder structure.
+- Set up global styles.
+- Configure typography.
+- Establish design tokens.
+- Build shared layouts.
+
+## Phase 3 — Public Website
+
+Build:
+- Homepage.
+- Hero.
+- Navigation.
+- Work page.
+- Project details.
+- Skills page.
+- About page.
+- Contact page.
+- Footer.
+
+## Phase 4 — Interactions
+
+Build:
+- Scroll animations.
+- Hover effects.
+- Page transitions.
+- Search and filters.
+- Contact form validation.
+- Loading and error states.
+
+## Phase 5 — Backend
+
+Build:
+- Supabase integration.
+- Database migrations.
+- Authentication.
+- Authorization.
+- RLS policies.
+- Admin dashboard.
+- CRUD functionality.
+- Inquiry management.
+
+## Phase 6 — Quality Assurance
+
+Test:
+- All routes.
+- All buttons.
+- All forms.
+- All navigation.
+- Database operations.
+- Authentication.
+- Permissions.
+- Responsive layouts.
+- Accessibility.
+- Performance.
+- Production build.
+
+## Phase 7 — Final Polish
+
+- Fix visual inconsistencies.
+- Improve spacing.
+- Improve typography.
+- Refine animations.
+- Remove console errors.
+- Remove unused code.
+- Verify all interactions.
+- Update documentation.
+
+# 20. IMPORTANT DEVELOPMENT RULES
+
+1. Do not stop after creating the homepage.
+2. Do not create a static-only mockup.
+3. Do not ignore the supplied PRDs.
+4. Do not invent personal information.
+5. Do not fabricate client projects or testimonials.
+6. Do not create fake backend integrations.
+7. Do not expose secrets.
+8. Do not leave broken buttons.
+9. Do not skip mobile layouts.
+10. Do not sacrifice functionality for appearance.
+11. Do not replace the approved color palette without a strong reason.
+12. Do not ask the owner questions that can be resolved through the supplied documents or sensible defaults.
+13. Make reasonable decisions independently.
+14. Keep the project organized and maintainable.
+15. Continue through all development phases until the application is complete.
+
+# 21. FINAL ACCEPTANCE CHECKLIST
+
+The project is complete only when:
+
+- [ ] All four PRDs have been followed.
+- [ ] Homepage is complete.
+- [ ] Hero matches the approved creative direction.
+- [ ] Navigation works.
+- [ ] Work page is complete.
+- [ ] Concept projects are clearly labeled.
+- [ ] Skills page is complete.
+- [ ] About page is complete.
+- [ ] Contact page works.
+- [ ] Animations work.
+- [ ] Mobile layout works.
+- [ ] Admin dashboard is implemented.
+- [ ] Authentication is protected.
+- [ ] Database migrations are provided.
+- [ ] RLS policies are implemented where Supabase is used.
+- [ ] SEO is configured.
+- [ ] Accessibility is considered.
+- [ ] No fake contact details are published.
+- [ ] No fake client results are published.
+- [ ] No broken links or dead buttons remain.
+- [ ] Production build succeeds.
+- [ ] README documentation is complete.
+
+# 22. FINAL EXECUTION INSTRUCTION
+
+You are authorized to inspect, create, modify and organize files inside the current project workspace to complete this application.
+
+Start by reading all four PRD documents.
+
+Then inspect the workspace and begin implementation.
+
+Do not merely explain what you would build.
+
+Actually build the complete application, verify it, fix errors and polish the final result.
+
+When finished, provide a concise development report containing:
+
+1. Features implemented.
+2. Pages completed.
+3. Technologies used.
+4. Database and backend status.
+5. Required environment variables.
+6. Any remaining external setup.
+7. How to run the application locally.
+8. Build and testing results.
+
+**The final result should feel like a premium portfolio created by an experienced professional product and engineering team.**
+
+Begin now.
