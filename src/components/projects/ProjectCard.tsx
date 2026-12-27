@@ -85,6 +85,14 @@ export function ProjectCard({
               aria-hidden="true"
             />
           </Link>
+          {project.live_url && (
+            <Link
+              href={project.live_url}
+              className="rounded-full bg-[#465441]/10 px-3 py-1 text-xs font-semibold text-[#465441] transition-colors hover:bg-[#465441] hover:text-[#FBF8F1]"
+            >
+              Live Website
+            </Link>
+          )}
         </div>
       </div>
     </motion.article>

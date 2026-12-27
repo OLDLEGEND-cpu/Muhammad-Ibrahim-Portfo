@@ -6,9 +6,11 @@ import {
   StaggerItem,
 } from "@/components/animations/MotionPrimitives";
 import { HeroSection } from "@/components/hero/HeroSection";
+import { PackagesSection } from "@/components/packages/PackagesSection";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { SkillCard } from "@/components/skills/SkillCard";
+import { TestimonialsSection } from "@/components/testimonials/TestimonialsSection";
 import {
   PrimaryButton,
   SecondaryButton,
@@ -142,6 +144,9 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* 3b. Social Proof / Testimonials (renders only when non-empty in lib/site-config.ts) */}
+      <TestimonialsSection />
+
       {/* 4. How I Work — 3-Step Editorial Process */}
       <section className="border-t border-[#C9D2B8]/50 bg-[#FFFFFF] py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -201,6 +206,9 @@ export default async function HomePage() {
           </StaggerContainer>
         </div>
       </section>
+
+      {/* 5b. Packages Section */}
+      <PackagesSection />
 
       {/* 6. Skills Preview */}
       <section className="bg-[#F5F1E8] py-20 sm:py-28">

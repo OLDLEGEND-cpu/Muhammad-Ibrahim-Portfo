@@ -33,7 +33,15 @@ export async function getPublishedProjects(): Promise<{
       return { projects: DEFAULT_PROJECTS, source: "local" };
     }
 
-    return { projects: data as Project[], source: "supabase" };
+    const merged = (data as Project[]).map((proj) => {
+      if (proj.live_url) return proj;
+      const localMatch = DEFAULT_PROJECTS.find((d) => d.slug === proj.slug);
+      return localMatch?.live_url
+        ? { ...proj, live_url: localMatch.live_url }
+        : proj;
+    });
+
+    return { projects: merged, source: "supabase" };
   } catch {
     return { projects: DEFAULT_PROJECTS, source: "local" };
   }

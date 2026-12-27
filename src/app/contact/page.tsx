@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, CheckCircle2, Linkedin, Phone, Sparkles } from "lucide-react";
+import {
+  ArrowUpRight,
+  CheckCircle2,
+  Linkedin,
+  MessageCircle,
+  Phone,
+  Sparkles,
+} from "lucide-react";
 import { Reveal } from "@/components/animations/MotionPrimitives";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { SectionHeading } from "@/components/ui/Buttons";
 import { getPublicSiteSettings } from "@/lib/data/portfolio-repository";
+import { WHATSAPP_URL } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -14,12 +22,13 @@ export const metadata: Metadata = {
 export default async function ContactPage({
   searchParams,
 }: {
-  searchParams: Promise<{ service?: string }>;
+  searchParams: Promise<{ service?: string; package?: string }>;
 }) {
-  const [{ service }, settings] = await Promise.all([
+  const [{ service, package: pkg }, settings] = await Promise.all([
     searchParams,
     getPublicSiteSettings(),
   ]);
+  const initialSelection = pkg || service;
 
   return (
     <section className="bg-[#F5F1E8] py-16 sm:py-24">
@@ -116,6 +125,27 @@ export default async function ContactPage({
                         <ArrowUpRight className="h-4 w-4 text-[#77786F] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </a>
                     )}
+                    <a
+                      href={WHATSAPP_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center justify-between rounded-2xl border border-[#C9D2B8] bg-[#FFFFFF] px-4 py-3 text-sm font-medium text-[#343B2F] transition-all hover:border-[#465441] hover:shadow-xs"
+                    >
+                      <span className="inline-flex items-center gap-2.5">
+                        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#F5F1E8] text-[#465441]">
+                          <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                        </span>
+                        <span>
+                          <span className="block text-[11px] font-semibold text-[#77786F] uppercase">
+                            WhatsApp
+                          </span>
+                          <span className="font-semibold text-[#343B2F]">
+                            Chat on WhatsApp
+                          </span>
+                        </span>
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 text-[#77786F] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </a>
                     {settings.github_url && (
                       <a
                         href={settings.github_url}
@@ -134,7 +164,7 @@ export default async function ContactPage({
 
           {/* Right Column: Contact Form */}
           <Reveal delay={0.1} className="lg:col-span-7">
-            <ContactForm initialService={service} />
+            <ContactForm initialService={initialSelection} />
           </Reveal>
         </div>
       </div>

@@ -20,6 +20,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const isAdminRoute = pathname?.startsWith("/admin");
+  const isDemoRoute = pathname?.startsWith("/demos");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
@@ -40,7 +41,7 @@ export function Navbar() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
-  if (isAdminRoute) return null;
+  if (isAdminRoute || isDemoRoute) return null;
 
   return (
     <header

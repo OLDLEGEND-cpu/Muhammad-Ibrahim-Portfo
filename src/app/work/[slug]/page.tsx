@@ -94,20 +94,29 @@ export default async function ProjectDetailPage({
             {project.full_description}
           </p>
 
-          {/* Optional External Links (Only shown when real URLs are provided) */}
+          {/* Optional Live Demo / External Links */}
           {(project.live_url || project.github_url) && (
             <div className="mt-7 flex flex-wrap gap-4">
-              {project.live_url && (
-                <a
-                  href={project.live_url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#465441] px-6 py-3 text-sm font-semibold text-[#FBF8F1] transition-colors hover:bg-[#343B2F]"
-                >
-                  Live Preview
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-              )}
+              {project.live_url &&
+                (project.live_url.startsWith("/") ? (
+                  <Link
+                    href={project.live_url}
+                    className="inline-flex items-center gap-2 rounded-full bg-[#465441] px-6 py-3 text-sm font-semibold text-[#FBF8F1] transition-colors hover:bg-[#343B2F]"
+                  >
+                    Open Live Website
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                ) : (
+                  <a
+                    href={project.live_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#465441] px-6 py-3 text-sm font-semibold text-[#FBF8F1] transition-colors hover:bg-[#343B2F]"
+                  >
+                    Live Preview
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                ))}
               {project.github_url && (
                 <a
                   href={project.github_url}

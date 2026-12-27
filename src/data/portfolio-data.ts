@@ -56,7 +56,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     thumbnail: "/images/projects/atelier-nord.jpg",
     gallery: ["/images/projects/atelier-nord.jpg"],
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Supabase"],
-    live_url: null,
+    live_url: "/demos/atelier-nord",
     github_url: null,
     project_type: "Concept Project",
     featured: true,

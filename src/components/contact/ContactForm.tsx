@@ -6,6 +6,9 @@ import { PrimaryButton } from "@/components/ui/Buttons";
 import { inquirySchema } from "@/lib/validations/schemas";
 
 const PROJECT_TYPES = [
+  "Catalogue Website",
+  "Online Store",
+  "Custom Website / Web App",
   "Website Development",
   "E-commerce Store",
   "Business Website",

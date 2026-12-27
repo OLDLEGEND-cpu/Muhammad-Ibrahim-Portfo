@@ -1,5 +1,6 @@
-import { ArrowUpRight, Linkedin, Lock, Phone } from "lucide-react";
+import { ArrowUpRight, Linkedin, Lock, MessageCircle, Phone } from "lucide-react";
 import Link from "next/link";
+import { WHATSAPP_URL } from "@/lib/site-config";
 import type { PublicSiteSettings } from "@/types/database";
 
 const FOOTER_LINKS = [
@@ -16,7 +17,7 @@ export function Footer({ settings }: { settings: PublicSiteSettings }) {
 
   return (
     <footer className="border-t border-[#465441]/30 bg-[#343B2F] text-[#F5F1E8]">
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+      <div className="mx-auto max-w-6xl px-4 pt-14 pb-24 sm:px-6 lg:px-8 lg:pt-16 lg:pb-16">
         <div className="grid gap-10 md:grid-cols-12 md:gap-8">
           {/* Brand Column */}
           <div className="md:col-span-5">
@@ -97,6 +98,18 @@ export function Footer({ settings }: { settings: PublicSiteSettings }) {
                   </a>
                 </li>
               )}
+              <li>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-[#FFFFFF]"
+                >
+                  <MessageCircle className="h-4 w-4 text-[#C9D2B8]" aria-hidden="true" />
+                  WhatsApp
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              </li>
               {settings.show_linkedin && settings.linkedin_url && (
                 <li>
                   <a
@@ -127,7 +140,10 @@ export function Footer({ settings }: { settings: PublicSiteSettings }) {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#C9D2B8]/20 pt-8 text-xs text-[#C9D2B8]/75 sm:flex-row sm:items-center">
-          <p>© {currentYear} Muhammad Ibrahim. All rights reserved.</p>
+          <p>
+            © {currentYear} Muhammad Ibrahim — Web Designer &amp; Developer.
+            Working worldwide.
+          </p>
           <div className="flex items-center gap-5">
             <span>Built with Next.js & TypeScript</span>
             <Link

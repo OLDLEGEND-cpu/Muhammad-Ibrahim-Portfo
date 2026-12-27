@@ -6,35 +6,39 @@ import { getPublicSiteSettings } from "@/lib/data/portfolio-repository";
 import "./globals.css";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const settings = await getPublicSiteSettings();
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const title =
+    "Muhammad Ibrahim — Web Designer & Developer | Websites That Turn Visitors Into Paying Clients";
+  const description =
+    "I build websites, online stores and landing pages for businesses worldwide. Clear prices, WhatsApp ordering, conversion-focused design. Next.js & React developer.";
 
   return {
     metadataBase: new URL(siteUrl),
     title: {
-      default: settings.site_title,
+      default: title,
       template: "%s | Muhammad Ibrahim",
     },
-    description: settings.meta_description,
+    description,
     openGraph: {
       type: "website",
       locale: "en_US",
       siteName: "Muhammad Ibrahim Portfolio",
-      title: settings.site_title,
-      description: settings.meta_description,
+      title,
+      description,
       images: [
         {
           url: "/images/hero/developer-illustration.jpg",
           width: 1024,
           height: 1024,
-          alt: "Muhammad Ibrahim — Web Developer & Digital Experience Creator",
+          alt: "Muhammad Ibrahim — Web Designer & Developer",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: settings.site_title,
-      description: settings.meta_description,
+      title,
+      description,
+      images: ["/images/hero/developer-illustration.jpg"],
     },
   };
 }
