@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import {
   ArrowUpRight,
   CheckCircle2,
+  Facebook,
   Linkedin,
   MessageCircle,
   Phone,
@@ -11,7 +12,7 @@ import { Reveal } from "@/components/animations/MotionPrimitives";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { SectionHeading } from "@/components/ui/Buttons";
 import { getPublicSiteSettings } from "@/lib/data/portfolio-repository";
-import { WHATSAPP_URL } from "@/lib/site-config";
+import { FACEBOOK_URL, WHATSAPP_URL } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -141,6 +142,27 @@ export default async function ContactPage({
                           </span>
                           <span className="font-semibold text-[#343B2F]">
                             Chat on WhatsApp
+                          </span>
+                        </span>
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 text-[#77786F] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </a>
+                    <a
+                      href={FACEBOOK_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center justify-between rounded-2xl border border-[#C9D2B8] bg-[#FFFFFF] px-4 py-3 text-sm font-medium text-[#343B2F] transition-all hover:border-[#465441] hover:shadow-xs"
+                    >
+                      <span className="inline-flex items-center gap-2.5">
+                        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#F5F1E8] text-[#465441]">
+                          <Facebook className="h-4 w-4" aria-hidden="true" />
+                        </span>
+                        <span>
+                          <span className="block text-[11px] font-semibold text-[#77786F] uppercase">
+                            Facebook
+                          </span>
+                          <span className="font-semibold text-[#343B2F]">
+                            Muhammad Ibrahim
                           </span>
                         </span>
                       </span>

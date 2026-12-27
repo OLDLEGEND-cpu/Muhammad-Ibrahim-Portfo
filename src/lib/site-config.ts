@@ -23,6 +23,8 @@ export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURICo
 
 export const PHONE_DISPLAY = "03304341156";
 export const PHONE_TEL = "tel:03304341156";
+export const FACEBOOK_URL =
+  "https://www.facebook.com/profile.php?id=61597916406400";
 
 export const PACKAGES_NOTE =
   "Final price depends on pages, products and features. Message me for an exact quote — free, no obligation. PKR payment accepted at the day's rate.";

@@ -1,6 +1,13 @@
-import { ArrowUpRight, Linkedin, Lock, MessageCircle, Phone } from "lucide-react";
+import {
+  ArrowUpRight,
+  Facebook,
+  Linkedin,
+  Lock,
+  MessageCircle,
+  Phone,
+} from "lucide-react";
 import Link from "next/link";
-import { WHATSAPP_URL } from "@/lib/site-config";
+import { FACEBOOK_URL, WHATSAPP_URL } from "@/lib/site-config";
 import type { PublicSiteSettings } from "@/types/database";
 
 const FOOTER_LINKS = [
@@ -107,6 +114,18 @@ export function Footer({ settings }: { settings: PublicSiteSettings }) {
                 >
                   <MessageCircle className="h-4 w-4 text-[#C9D2B8]" aria-hidden="true" />
                   WhatsApp
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={FACEBOOK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-[#FFFFFF]"
+                >
+                  <Facebook className="h-4 w-4 text-[#C9D2B8]" aria-hidden="true" />
+                  Facebook
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
               </li>
